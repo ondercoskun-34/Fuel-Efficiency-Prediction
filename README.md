@@ -33,6 +33,8 @@ A deep learning project that predicts vehicle fuel efficiency using an Artificia
 
 An interactive web application that predicts fuel efficiency in MPG and L/100 km based on vehicle specifications.
 
+[Launch Live Application](https://fuel-efficiency-prediction-onder.streamlit.app)
+
 ![Application Preview](prediction.png)
 
 ## Installation
